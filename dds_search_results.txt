@@ -1,0 +1,166 @@
+
+C:\flutter\flutter\packages\flutter_tools\lib\src\base\dds.dart:23:    show DartDevelopmentServiceException, ExistingDartDevelopmentServiceException;
+C:\flutter\flutter\packages\flutter_tools\lib\src\base\dds.dart:26:    Future<DartDevelopmentServiceLauncher> Function({
+C:\flutter\flutter\packages\flutter_tools\lib\src\base\dds.dart:41:DDSLauncherCallback ddsLauncherCallback = DartDevelopmentServiceLauncher.start;
+C:\flutter\flutter\packages\flutter_tools\lib\src\base\dds.dart:43:/// Helper class to launch a [DartDevelopmentServiceLauncher]. Allows for us to
+C:\flutter\flutter\packages\flutter_tools\lib\src\base\dds.dart:45:class DartDevelopmentService with DartDevelopmentServiceLocalOperationsMixin {
+C:\flutter\flutter\packages\flutter_tools\lib\src\base\dds.dart:46:  DartDevelopmentService({required Logger logger}) : _logger = logger;
+C:\flutter\flutter\packages\flutter_tools\lib\src\base\dds.dart:48:  DartDevelopmentServiceLauncher? _ddsInstance;
+C:\flutter\flutter\packages\flutter_tools\lib\src\base\dds.dart:66:  Future<void> startDartDevelopmentService(
+C:\flutter\flutter\packages\flutter_tools\lib\src\base\dds.dart:106:    } on DartDevelopmentServiceException catch (e) {
+C:\flutter\flutter\packages\flutter_tools\lib\src\base\dds.dart:108:      if (e is ExistingDartDevelopmentServiceException) {
+C:\flutter\flutter\packages\flutter_tools\lib\src\base\dds.dart:120:/// [DartDevelopmentService].
+C:\flutter\flutter\packages\flutter_tools\lib\src\base\dds.dart:121:mixin DartDevelopmentServiceLocalOperationsMixin {
+C:\flutter\flutter\packages\flutter_tools\lib\src\base\dds.dart:131:  Future<void> startDartDevelopmentService(
+C:\flutter\flutter\packages\flutter_tools\lib\src\base\dds.dart:142:  /// A convenience method used to create a [DartDevelopmentService] instance
+C:\flutter\flutter\packages\flutter_tools\lib\src\base\dds.dart:144:  Future<void> startDartDevelopmentServiceFromDebuggingOptions(
+C:\flutter\flutter\packages\flutter_tools\lib\src\base\dds.dart:147:  }) => startDartDevelopmentService(
+C:\flutter\flutter\packages\flutter_tools\lib\src\commands\daemon.dart:1019:    registerHandler('startDartDevelopmentService', startDartDevelopmentService);
+C:\flutter\flutter\packages\flutter_tools\lib\src\commands\daemon.dart:1020:    registerHandler('shutdownDartDevelopmentService', shutdownDartDevelopmentService);
+C:\flutter\flutter\packages\flutter_tools\lib\src\commands\daemon.dart:1262:  Future<Map<String, Object?>> startDartDevelopmentService(Map<String, Object?> args) async {
+C:\flutter\flutter\packages\flutter_tools\lib\src\commands\daemon.dart:1279:    await device.dds.startDartDevelopmentService(
+C:\flutter\flutter\packages\flutter_tools\lib\src\commands\daemon.dart:1294:  Future<void> shutdownDartDevelopmentService(Map<String, Object?> args) async {
+C:\flutter\flutter\packages\flutter_tools\lib\src\drive\drive_service.dart:221:        await device.dds.startDartDevelopmentServiceFromDebuggingOptions(
+C:\flutter\flutter\packages\flutter_tools\lib\src\drive\drive_service.dart:226:      } on DartDevelopmentServiceException {
+C:\flutter\flutter\packages\flutter_tools\lib\src\isolated\devfs_web.dart:105:  final DartDevelopmentServiceConfiguration ddsConfig;
+C:\flutter\flutter\packages\flutter_tools\lib\src\isolated\resident_web_runner.dart:305:          ddsConfig: DartDevelopmentServiceConfiguration(
+C:\flutter\flutter\packages\flutter_tools\lib\src\isolated\resident_web_runner.dart:399:    } on DartDevelopmentServiceException catch (error) {
+C:\flutter\flutter\packages\flutter_tools\lib\src\isolated\resident_web_runner.dart:403:      if (error.errorCode == DartDevelopmentServiceException.failedToStartError) {
+C:\flutter\flutter\packages\flutter_tools\lib\src\isolated\web_asset_server.dart:184:    DartDevelopmentServiceConfiguration ddsConfig,
+C:\flutter\flutter\packages\flutter_tools\lib\src\proxied_devices\devices.dart:297:  ProxiedDartDevelopmentService? _proxiedDds;
+C:\flutter\flutter\packages\flutter_tools\lib\src\proxied_devices\devices.dart:299:  DartDevelopmentService get dds {
+C:\flutter\flutter\packages\flutter_tools\lib\src\proxied_devices\devices.dart:303:    return _proxiedDds ??= ProxiedDartDevelopmentService(
+C:\flutter\flutter\packages\flutter_tools\lib\src\proxied_devices\devices.dart:797:/// A class that starts the [DartDevelopmentService] on the daemon.
+C:\flutter\flutter\packages\flutter_tools\lib\src\proxied_devices\devices.dart:802:class ProxiedDartDevelopmentService
+C:\flutter\flutter\packages\flutter_tools\lib\src\proxied_devices\devices.dart:803:    with DartDevelopmentServiceLocalOperationsMixin
+C:\flutter\flutter\packages\flutter_tools\lib\src\proxied_devices\devices.dart:804:    implements DartDevelopmentService {
+C:\flutter\flutter\packages\flutter_tools\lib\src\proxied_devices\devices.dart:805:  ProxiedDartDevelopmentService(
+C:\flutter\flutter\packages\flutter_tools\lib\src\proxied_devices\devices.dart:811:    @visibleForTesting DartDevelopmentService? localDds,
+C:\flutter\flutter\packages\flutter_tools\lib\src\proxied_devices\devices.dart:815:       _localDds = localDds ?? DartDevelopmentService(logger: logger);
+C:\flutter\flutter\packages\flutter_tools\lib\src\proxied_devices\devices.dart:848:  final DartDevelopmentService _localDds;
+C:\flutter\flutter\packages\flutter_tools\lib\src\proxied_devices\devices.dart:853:  Future<void> startDartDevelopmentService(
+C:\flutter\flutter\packages\flutter_tools\lib\src\proxied_devices\devices.dart:873:      await _localDds.startDartDevelopmentService(
+C:\flutter\flutter\packages\flutter_tools\lib\src\proxied_devices\devices.dart:896:    const method = 'device.startDartDevelopmentService';
+C:\flutter\flutter\packages\flutter_tools\lib\src\proxied_devices\devices.dart:973:      await connection.sendRequest('device.shutdownDartDevelopmentService', <String, Object?>{
+C:\flutter\flutter\packages\flutter_tools\lib\src\runner\flutter_command.dart:525:          'if the Dart Development Service (DDS) is enabled, this will not be the port '
+C:\flutter\flutter\packages\flutter_tools\lib\src\runner\flutter_command.dart:590:          'When this value is provided, the Dart Development Service (DDS) will be '
+C:\flutter\flutter\packages\flutter_tools\lib\src\runner\flutter_command.dart:606:      'disable-dds',
+C:\flutter\flutter\packages\flutter_tools\lib\src\test\flutter_tester_device.dart:69:  late final _ddsLauncher = DartDevelopmentService(logger: logger);
+C:\flutter\flutter\packages\flutter_tools\lib\src\test\flutter_tester_device.dart:179:          logger.printTrace('test $id: Starting Dart Development Service');
+C:\flutter\flutter\packages\flutter_tools\lib\src\test\flutter_tester_device.dart:180:          await _ddsLauncher.startDartDevelopmentServiceFromDebuggingOptions(
+C:\flutter\flutter\packages\flutter_tools\lib\src\test\flutter_tester_device.dart:187:            'test $id: Dart Development Service started at $forwardingUri, forwarding to VM service at $detectedUri.',
+C:\flutter\flutter\packages\flutter_tools\lib\src\test\integration_test_device.dart:36:  late final _ddsLauncher = DartDevelopmentService(logger: globals.logger);
+C:\flutter\flutter\packages\flutter_tools\lib\src\test\integration_test_device.dart:79:      globals.printTrace('test $id: Starting Dart Development Service');
+C:\flutter\flutter\packages\flutter_tools\lib\src\test\integration_test_device.dart:80:      await _ddsLauncher.startDartDevelopmentServiceFromDebuggingOptions(
+C:\flutter\flutter\packages\flutter_tools\lib\src\test\integration_test_device.dart:85:        'test $id: Dart Development Service started at ${_ddsLauncher.uri}, forwarding to VM service at $vmServiceUri.',
+C:\flutter\flutter\packages\flutter_tools\lib\src\device.dart:622:  }) : dds = DartDevelopmentService(logger: logger);
+C:\flutter\flutter\packages\flutter_tools\lib\src\device.dart:740:  final DartDevelopmentService dds;
+C:\flutter\flutter\packages\flutter_tools\lib\src\resident_runner.dart:317:              await device!.dds.startDartDevelopmentServiceFromDebuggingOptions(
+C:\flutter\flutter\packages\flutter_tools\lib\src\resident_runner.dart:322:            } on DartDevelopmentServiceException catch (e, st) {
+C:\flutter\flutter\packages\flutter_tools\lib\src\resident_runner.dart:323:              if (e.errorCode == DartDevelopmentServiceException.existingDdsInstanceError) {
+C:\flutter\flutter\packages\flutter_tools\lib\src\resident_runner.dart:1280:    shutdownDartDevelopmentService();
+C:\flutter\flutter\packages\flutter_tools\lib\src\resident_runner.dart:1299:  void shutdownDartDevelopmentService() {
+C:\flutter\flutter\packages\flutter_tools\lib\src\resident_runner.dart:1461:      final DartDevelopmentService dds = device.device!.dds;
+C:\flutter\flutter\packages\flutter_tools\lib\src\run_cold.dart:82:      final DartDevelopmentService dds = flutterDevice.device!.dds;
+C:\flutter\flutter\packages\flutter_tools\lib\src\run_hot.dart:289:        final DartDevelopmentService dds = flutterDevices.first.device!.dds;
+C:\flutter\flutter\packages\flutter_tools\lib\src\run_hot.dart:1247:    shutdownDartDevelopmentService();
+C:\flutter\flutter\packages\flutter_tools\test\commands.shard\hermetic\attach_test.dart:93:      late FakeDartDevelopmentService fakeDds;
+C:\flutter\flutter\packages\flutter_tools\test\commands.shard\hermetic\attach_test.dart:99:        fakeDds = FakeDartDevelopmentService();
+C:\flutter\flutter\packages\flutter_tools\test\commands.shard\hermetic\attach_test.dart:1023:        final fakeDds = FakeDartDevelopmentService();
+C:\flutter\flutter\packages\flutter_tools\test\commands.shard\hermetic\attach_test.dart:1837:class FakeDartDevelopmentService extends Fake implements DartDevelopmentService {
+C:\flutter\flutter\packages\flutter_tools\test\commands.shard\hermetic\attach_test.dart:1843:  Future<void> startDartDevelopmentService(
+C:\flutter\flutter\packages\flutter_tools\test\commands.shard\hermetic\attach_test.dart:1863:  late DartDevelopmentService dds;
+C:\flutter\flutter\packages\flutter_tools\test\commands.shard\hermetic\attach_test.dart:1973:  DartDevelopmentService get dds => throw UnimplementedError('getter dds not implemented');
+C:\flutter\flutter\packages\flutter_tools\test\commands.shard\hermetic\daemon_test.dart:642:      'device.startDartDevelopmentService and .shutdownDartDevelopmentService starts and stops DDS',
+C:\flutter\flutter\packages\flutter_tools\test\commands.shard\hermetic\daemon_test.dart:660:            'method': 'device.startDartDevelopmentService',
+C:\flutter\flutter\packages\flutter_tools\test\commands.shard\hermetic\daemon_test.dart:695:            'method': 'device.shutdownDartDevelopmentService',
+C:\flutter\flutter\packages\flutter_tools\test\commands.shard\hermetic\daemon_test.dart:1188:  final FakeDartDevelopmentService dds = FakeDartDevelopmentService();
+C:\flutter\flutter\packages\flutter_tools\test\commands.shard\hermetic\daemon_test.dart:1228:class FakeDartDevelopmentService extends Fake implements DartDevelopmentService {
+C:\flutter\flutter\packages\flutter_tools\test\commands.shard\hermetic\daemon_test.dart:1249:  Future<void> startDartDevelopmentService(
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\base\dds_exception_test.dart:10:  group('DartDevelopmentServiceException.fromJSON', () {
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\base\dds_exception_test.dart:12:      final actual = DartDevelopmentServiceException.fromJson(<String, Object>{
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\base\dds_exception_test.dart:13:        'error_code': DartDevelopmentServiceException.existingDdsInstanceError,
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\base\dds_exception_test.dart:17:      final expected = DartDevelopmentServiceException.existingDdsInstance(
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\base\dds_exception_test.dart:23:      expect(actual, isA<ExistingDartDevelopmentServiceException>());
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\base\dds_exception_test.dart:25:        (actual as ExistingDartDevelopmentServiceException).ddsUri,
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\base\dds_exception_test.dart:26:        (expected as ExistingDartDevelopmentServiceException).ddsUri,
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\base\dds_exception_test.dart:31:      final actual = DartDevelopmentServiceException.fromJson(<String, Object>{
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\base\dds_exception_test.dart:32:        'error_code': DartDevelopmentServiceException.connectionError,
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\base\dds_exception_test.dart:35:      final expected = DartDevelopmentServiceException.connectionIssue('Foo');
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\base\dds_exception_test.dart:41:      final expected = DartDevelopmentServiceException.failedToStart();
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\base\dds_exception_test.dart:42:      final actual = DartDevelopmentServiceException.fromJson(<String, Object>{
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\base\dds_exception_test.dart:43:        'error_code': DartDevelopmentServiceException.failedToStartError,
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\drive\drive_service_test.dart:241:      final dds = device.dds as FakeDartDevelopmentService;
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\drive\drive_service_test.dart:483:  final DartDevelopmentService dds = FakeDartDevelopmentService();
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\drive\drive_service_test.dart:530:class FakeDartDevelopmentService extends Fake
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\drive\drive_service_test.dart:531:    with DartDevelopmentServiceLocalOperationsMixin
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\drive\drive_service_test.dart:532:    implements DartDevelopmentService {
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\drive\drive_service_test.dart:540:  Future<void> startDartDevelopmentService(
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\proxied_devices\proxied_devices_test.dart:633:  group('ProxiedDartDevelopmentService', () {
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\proxied_devices\proxied_devices_test.dart:639:      final dds = ProxiedDartDevelopmentService(
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\proxied_devices\proxied_devices_test.dart:650:      final Future<void> startFuture = dds.startDartDevelopmentService(
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\proxied_devices\proxied_devices_test.dart:659:      expect(startMessage.data['method'], 'device.startDartDevelopmentService');
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\proxied_devices\proxied_devices_test.dart:688:      expect(shutdownMessage.data['method'], 'device.shutdownDartDevelopmentService');
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\proxied_devices\proxied_devices_test.dart:699:        final dds = ProxiedDartDevelopmentService(
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\proxied_devices\proxied_devices_test.dart:710:        final Future<void> startFuture = dds.startDartDevelopmentService(
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\proxied_devices\proxied_devices_test.dart:719:        expect(startMessage.data['method'], 'device.startDartDevelopmentService');
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\proxied_devices\proxied_devices_test.dart:748:        expect(shutdownMessage.data['method'], 'device.shutdownDartDevelopmentService');
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\proxied_devices\proxied_devices_test.dart:758:        final localDds = FakeDartDevelopmentService();
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\proxied_devices\proxied_devices_test.dart:760:        final dds = ProxiedDartDevelopmentService(
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\proxied_devices\proxied_devices_test.dart:770:        await dds.startDartDevelopmentService(
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\proxied_devices\proxied_devices_test.dart:798:        final localDds = FakeDartDevelopmentService();
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\proxied_devices\proxied_devices_test.dart:800:        final dds = ProxiedDartDevelopmentService(
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\proxied_devices\proxied_devices_test.dart:812:        final Future<void> startFuture = dds.startDartDevelopmentService(
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\proxied_devices\proxied_devices_test.dart:822:        expect(startMessage.data['method'], 'device.startDartDevelopmentService');
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\proxied_devices\proxied_devices_test.dart:832:          'command not understood: device.startDartDevelopmentService',
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\proxied_devices\proxied_devices_test.dart:970:          'command not understood: device.startDartDevelopmentService',
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\proxied_devices\proxied_devices_test.dart:1218:class FakeDartDevelopmentService extends Fake implements DartDevelopmentService {
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\proxied_devices\proxied_devices_test.dart:1232:  Future<void> startDartDevelopmentService(
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\web\devfs_web_ddc_modules_test.dart:807:        ddsConfig: const DartDevelopmentServiceConfiguration(enable: false),
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\web\devfs_web_ddc_modules_test.dart:914:          ddsConfig: const DartDevelopmentServiceConfiguration(enable: false),
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\web\devfs_web_ddc_modules_test.dart:987:      ddsConfig: const DartDevelopmentServiceConfiguration(enable: false),
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\web\devfs_web_ddc_modules_test.dart:1037:      ddsConfig: const DartDevelopmentServiceConfiguration(enable: false),
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\web\devfs_web_ddc_modules_test.dart:1089:      ddsConfig: const DartDevelopmentServiceConfiguration(enable: false),
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\web\devfs_web_ddc_modules_test.dart:1134:        const DartDevelopmentServiceConfiguration(enable: false),
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\web\devfs_web_ddc_modules_test.dart:1174:        const DartDevelopmentServiceConfiguration(enable: false),
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\web\devfs_web_ddc_modules_test.dart:1259:        ddsConfig: const DartDevelopmentServiceConfiguration(enable: false),
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\web\devfs_web_test.dart:934:        ddsConfig: const DartDevelopmentServiceConfiguration(enable: false),
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\web\devfs_web_test.dart:1042:        ddsConfig: const DartDevelopmentServiceConfiguration(enable: false),
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\web\devfs_web_test.dart:1155:          ddsConfig: const DartDevelopmentServiceConfiguration(enable: false),
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\web\devfs_web_test.dart:1230:        ddsConfig: const DartDevelopmentServiceConfiguration(enable: false),
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\web\devfs_web_test.dart:1280:        ddsConfig: const DartDevelopmentServiceConfiguration(enable: false),
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\web\devfs_web_test.dart:1335:        ddsConfig: const DartDevelopmentServiceConfiguration(enable: false),
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\web\devfs_web_test.dart:1384:        const DartDevelopmentServiceConfiguration(enable: false),
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\web\devfs_web_test.dart:1424:        const DartDevelopmentServiceConfiguration(enable: false),
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\web\devfs_web_test.dart:1516:        ddsConfig: const DartDevelopmentServiceConfiguration(enable: false),
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\web\web_asset_server_test.dart:287:        const DartDevelopmentServiceConfiguration(enable: false),
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\web\web_asset_server_test.dart:316:          const DartDevelopmentServiceConfiguration(enable: false),
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\web\web_asset_server_test.dart:344:        const DartDevelopmentServiceConfiguration(enable: false),
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\web\web_asset_server_test.dart:373:          const DartDevelopmentServiceConfiguration(enable: false),
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\cold_test.dart:215:  DartDevelopmentService get dds => FakeDartDevelopmentService();
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\cold_test.dart:225:class FakeDartDevelopmentService extends Fake implements DartDevelopmentService {
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\cold_test.dart:239:  Future<void> startDartDevelopmentService(
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\flutter_tester_device_test.dart:306:            return FakeDartDevelopmentServiceLauncher(uri: Uri.parse('http://localhost:1234'));
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\hot_shared.dart:53:  final DartDevelopmentService dds = FakeDartDevelopmentService();
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\hot_shared.dart:90:class FakeDartDevelopmentService extends Fake implements DartDevelopmentService {
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\integration_test_device_test.dart:105:          return FakeDartDevelopmentServiceLauncher(uri: Uri.parse('http://localhost:1234'));
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\resident_runner_helpers.dart:117:class FakeDartDevelopmentService extends Fake
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\resident_runner_helpers.dart:118:    with DartDevelopmentServiceLocalOperationsMixin
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\resident_runner_helpers.dart:119:    implements DartDevelopmentService {
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\resident_runner_helpers.dart:139:class FakeDartDevelopmentServiceException implements DartDevelopmentServiceException {
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\resident_runner_helpers.dart:140:  FakeDartDevelopmentServiceException({this.message = defaultMessage});
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\resident_runner_helpers.dart:143:  final int errorCode = DartDevelopmentServiceException.existingDdsInstanceError;
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\resident_runner_helpers.dart:407:  late DartDevelopmentService dds = FakeDartDevelopmentService();
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\resident_runner_test.dart:1929:        final device = FakeDevice()..dds = DartDevelopmentService(logger: testLogger);
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\resident_runner_test.dart:1942:              throw DartDevelopmentServiceException.existingDdsInstance(
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\resident_runner_test.dart:1997:        final device = FakeDevice()..dds = DartDevelopmentService(logger: testLogger);
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\resident_runner_test.dart:2016:              return FakeDartDevelopmentServiceLauncher(uri: remoteVmServiceUri);
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\resident_web_runner_test.dart:280:      webDevFS.exception = DartDevelopmentServiceException.failedToStart();
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\resident_web_runner_test.dart:2009:  final dds = DartDevelopmentService(logger: test_fakes.FakeLogger());
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\run_hot_test.dart:59:        expect((flutterDevice.device.dds as FakeDartDevelopmentService).wasShutdown, true);
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\run_hot_test.dart:139:          expect((flutterDevice.device.dds as FakeDartDevelopmentService).wasShutdown, true);
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\terminal_handler_test.dart:763:      final DartDevelopmentService dds = runner.flutterDevices.single.device!.dds;
+C:\flutter\flutter\packages\flutter_tools\test\general.shard\terminal_handler_test.dart:1594:  DartDevelopmentService dds = DartDevelopmentService(logger: FakeLogger());
+C:\flutter\flutter\packages\flutter_tools\test\src\fakes.dart:795:class FakeDartDevelopmentServiceLauncher extends Fake implements DartDevelopmentServiceLauncher {
+C:\flutter\flutter\packages\flutter_tools\test\src\fakes.dart:796:  FakeDartDevelopmentServiceLauncher({required this.uri, this.devToolsUri, this.dtdUri});
+
